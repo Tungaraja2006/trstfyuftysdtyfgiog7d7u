@@ -1,0 +1,38 @@
+.open-loop{
+    margin-bottom: 0px;
+}
+
+.video-info{
+    display: Grid;
+    grid-template-columns: 100px 100px;
+}
+.channel-icon{
+    width: 80px;
+    height: 60px;
+}
+.div-example{
+    display: inline-block;s
+    height: 30px;
+}
+.video-one{
+    height: 10px;
+    margin-top: 0px;
+}
+
+.video-description{
+    width: 300px;
+    font-family: Arial;
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 0px;
+    margin-bottom: 4px;
+    
+}
+
+.video-stats{
+    margin-top: 0px;
+    margin-left: 3px;
+    font-family: Arial;
+    font-size: 15px;
+}
+
